@@ -146,6 +146,7 @@
 ## Math
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0069-sqrtx) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -441,4 +442,8 @@
 |  |
 | ------- |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2097-valid-arrangement-of-pairs) |
+## Recursion
+|  |
+| ------- |
+| [0050-powx-n](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0050-powx-n) |
 <!---LeetCode Topics End-->
