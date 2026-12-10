@@ -99,6 +99,7 @@
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2256-minimum-average-difference](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2301-match-substring-after-replacement) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -187,6 +188,7 @@
 | [0217-contains-duplicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0217-contains-duplicate) |
 | [1202-smallest-string-with-swaps](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1357-apply-discount-every-n-orders) |
+| [2295-replace-elements-in-an-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2301-match-substring-after-replacement) |
 | [2747-count-zero-request-servers](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2747-count-zero-request-servers) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -361,6 +363,7 @@
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3360-stone-removal-game) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Ordered Set
