@@ -103,6 +103,7 @@
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1357-apply-discount-every-n-orders) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1385-find-the-distance-value-between-two-arrays) |
@@ -245,6 +246,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1992-find-all-groups-of-farmland) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
 ## Sorting
@@ -332,6 +334,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
 | [2076-process-restricted-friend-requests](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2076-process-restricted-friend-requests) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -358,6 +361,7 @@
 | [1202-smallest-string-with-swaps](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1992-find-all-groups-of-farmland) |
 | [2097-valid-arrangement-of-pairs](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2097-valid-arrangement-of-pairs) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -367,6 +371,7 @@
 |  |
 | ------- |
 | [1254-number-of-closed-islands](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1254-number-of-closed-islands) |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [1992-find-all-groups-of-farmland](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3619-count-islands-with-total-value-divisible-by-k](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3619-count-islands-with-total-value-divisible-by-k) |
@@ -522,6 +527,7 @@
 ## Counting
 |  |
 | ------- |
+| [1267-count-servers-that-communicate](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1267-count-servers-that-communicate) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Brainteaser
