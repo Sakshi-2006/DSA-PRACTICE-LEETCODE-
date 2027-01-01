@@ -273,6 +273,7 @@
 |  |
 | ------- |
 | [0069-sqrtx](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0069-sqrtx) |
+| [0278-first-bad-version](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -538,4 +539,8 @@
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sakshi-2006/DSA-PRACTICE-LEETCODE-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
